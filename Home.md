@@ -4,7 +4,7 @@ Welcome to the OS-Live-Toram-10 wiki!
 - Copy the ISO to your USB drive
 - Create a "grub.txt" file in your USB
 
-`menuentry "Ubuntu 20.04 ISO" {` < br/>
+`menuentry "Ubuntu 20.04 ISO" {` br />
     set root=(hd0,msdos1)
     set isofile="/ubuntu-18.04-desktop-amd64.iso"
         loopback loop $isofile
