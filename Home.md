@@ -6,7 +6,7 @@ Welcome to the OS-Live-Toram-10 wiki!
 
 `menuentry "Live" {` <br /> 
   `  set root=(hd0,msdos1)` <br /> 
-  \### use hd0,gpt1 instead if u have GPT (GUID Partition Table) formatted drive <br />
+  \### use hd0,gpt1 instead if u have a GPT (GUID Partition Table) formatted drive <br />
   `  set isofile="/ubuntu-18.04-desktop-amd64.iso"` <br /> 
   `  loopback loop $isofile` <br /> 
   `  linux (loop)/casper/vmlinuz.efi boot=casper iso-scan/filename=$isofile toram ---` <br /> 
