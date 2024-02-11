@@ -4,9 +4,9 @@ Welcome to the OS-Live-Toram-10 wiki!
 - Copy the ISO to your USB drive
 - Create a "grub.txt" file in your USB
 
-`menuentry "Ubuntu 20.04 ISO" {` <br /> 
+`menuentry "Live" {` <br /> 
   `  set root=(hd0,msdos1)` <br /> 
-  `  set isofile="/isos/ubuntu-17.10.1-desktop-amd64"` <br /> 
+  `  set isofile="/isos/ubuntu-18.04-desktop-amd64.iso"` <br /> 
   `  loopback loop $isofile` <br /> 
   `  linux (loop)/casper/vmlinuz.efi boot=casper iso-scan/filename=$isofile --` <br /> 
   `  initrd (loop)/casper/initrd.lz` <br /> 
