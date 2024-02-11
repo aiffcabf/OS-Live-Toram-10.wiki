@@ -16,3 +16,7 @@ Welcome to the OS-Live-Toram-10 wiki!
 - When GRUB appears press C on keyboard
 - Command `configfile (hd0,msdos1)/grub.txt`
 - Press ENTER or CTRL-X
+
+- When u'll be on Desktop press CTRL-Alt-T and type these command
+`shutdown -c` < br/>
+`shutdown -h 10`
