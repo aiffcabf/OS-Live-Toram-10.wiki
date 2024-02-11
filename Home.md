@@ -18,5 +18,5 @@ Welcome to the OS-Live-Toram-10 wiki!
 - Press ENTER or CTRL-X
 
 - When u'll be on Desktop press CTRL-Alt-T and type these commands
-`shutdown -c` <br />
+`shutdown -c` <br /> 
 `shutdown -h 10`
