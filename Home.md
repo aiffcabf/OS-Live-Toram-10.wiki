@@ -14,4 +14,5 @@ Welcome to the OS-Live-Toram-10 wiki!
 
 - Boot from your USB in EFI
 - When GRUB appears press C on keyboard
-- command `configfile (hd0,msdos1)/grub.txt`
+- Command `configfile (hd0,msdos1)/grub.txt`
+- Press ENTER or CTRL-X
