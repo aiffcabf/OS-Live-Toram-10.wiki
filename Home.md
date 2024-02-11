@@ -8,7 +8,7 @@ Welcome to the OS-Live-Toram-10 wiki!
   `  set root=(hd0,msdos1)` <br /> 
   `  set isofile="/ubuntu-18.04-desktop-amd64.iso"` <br /> 
   `  loopback loop $isofile` <br /> 
-  `  linux (loop)/casper/vmlinuz.efi boot=casper iso-scan/filename=$isofile --` <br /> 
+  `  linux (loop)/casper/vmlinuz.efi boot=casper iso-scan/filename=$isofile toram ---` <br /> 
   `  initrd (loop)/casper/initrd.lz` <br /> 
 `}`
 
