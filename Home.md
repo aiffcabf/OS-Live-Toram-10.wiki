@@ -3,3 +3,4 @@ Welcome to the OS-Live-Toram-10 wiki!
 - Mount it and copy only EFI/ and boot/ to your USB drive
 - Copy the ISO to your USB drive
 - create a "grub.txt" file in your USB
+`aaaaaaaaaa`
