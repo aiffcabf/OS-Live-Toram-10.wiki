@@ -4,6 +4,6 @@ Welcome to the OS-Live-Toram-10 wiki!
 - Copy the ISO to your USB drive
 - Create a "grub.txt" file in your USB
 
-`menuentry "Ubuntu 20.04 ISO" {` < br /> 
+`menuentry "Ubuntu 20.04 ISO" {` <br /> 
 
 - Boot from your USB in EFI
