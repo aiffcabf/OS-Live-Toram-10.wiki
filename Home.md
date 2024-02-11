@@ -1,5 +1,5 @@
 Welcome to the OS-Live-Toram-10 wiki!
-- Download a Ubuntu 18.04 AMD 64 ISO (just an example this method works from old lots of old ISO to 19.04)
+- Download a Ubuntu 18.04 AMD 64 ISO (just an example this method works old lots of old ISO to 19.04)
 - Mount it and copy only EFI/ and boot/ to your USB drive
 - Copy the ISO to your USB drive
 - Create a "grub.txt" file in your USB
